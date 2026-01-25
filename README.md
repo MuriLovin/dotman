@@ -6,14 +6,15 @@ A simple dotfile manager using Bun.
 
 ```bash
 bun install
+bun link
 ```
 
 ## Usage
 
-Run the dotman directly via Bun:
+Run the dotman using the `dtm` alias:
 
 ```bash
-bun run src/index.ts <command> [args]
+dtm <command> [args]
 ```
 
 ## Commands
@@ -21,39 +22,39 @@ bun run src/index.ts <command> [args]
 ### Setup
 Creates symlinks for all configured dotfiles.
 ```bash
-bun run src/index.ts setup
+dtm setup
 ```
 
 ### Add
 Adds a new link to track.
 ```bash
-bun run src/index.ts add <origin> <target> <type>
+dtm add <origin> <target> <type>
 ```
 Example:
 ```bash
-bun run src/index.ts add ~/.zshrc ~/.dotfiles/.zshrc file
+dtm add ~/.zshrc ~/.dotfiles/.zshrc file
 ```
 
 ### Remove
 Removes a link from tracking and deletes the symlink.
 ```bash
-bun run src/index.ts rm <path>
+dtm rm <path>
 ```
 Example:
 ```bash
-bun run src/index.ts rm ~/.zshrc
+dtm rm ~/.zshrc
 ```
 
 ### List
 Lists all tracked links and their status.
 ```bash
-bun run src/index.ts ls
+dtm ls
 ```
 
 ### Purge
 Removes all created symlinks (but keeps them in config).
 ```bash
-bun run src/index.ts purge
+dtm purge
 ```
 
 ## Architecture
