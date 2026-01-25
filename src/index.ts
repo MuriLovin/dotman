@@ -1,3 +1,4 @@
+#!/usr/bin/env bun
 import { parseArgs } from "util";
 import { Filesystem } from "./core/filesystem";
 import { ConfigManager } from "./core/config";
