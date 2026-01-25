@@ -2,6 +2,9 @@
 
 A simple dotfile manager using Bun.
 
+> [!WARNING]
+> This project is in early development (v0.0.1) and is currently **unstable**. Use with caution.
+
 ## Installation
 
 ```bash
